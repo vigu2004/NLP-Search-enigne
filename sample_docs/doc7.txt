@@ -1,0 +1,2 @@
+This tutorial shows how to build a mini search engine in Python using TF-IDF and cosine similarity.
+We will index a small set of documents and rank results for a user query.

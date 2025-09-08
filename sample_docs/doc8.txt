@@ -1,0 +1,2 @@
+Flask and Streamlit are popular Python frameworks for building web apps quickly.
+Flask gives control over routes and templates, while Streamlit makes data apps easy to prototype.

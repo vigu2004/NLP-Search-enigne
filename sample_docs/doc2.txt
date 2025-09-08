@@ -1,0 +1,3 @@
+Natural Language Processing (NLP) focuses on understanding human language.
+Common tasks include tokenization, stemming, lemmatization, sentiment analysis, and text classification.
+Search engines often rely on TF-IDF to index documents.

@@ -1,0 +1,2 @@
+This article describes how web search ranking works using cosine similarity between query and document vectors.
+We also consider stop words and normalization when building a search pipeline.

@@ -1,0 +1,2 @@
+Movie reviews often express strong opinions. Some reviews are positive and others are negative.
+A simple sentiment analysis model can classify reviews using bag-of-words and logistic regression.
